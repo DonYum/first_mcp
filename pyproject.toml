@@ -1,0 +1,15 @@
+[project]
+name = "file-analyzer-mcp"
+version = "0.1.0"
+description = "文件智能分析 MCP Server"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.1.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+file-analyzer-mcp = "file_analyzer_mcp.server:main"

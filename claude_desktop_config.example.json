@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "file-analyzer": {
+      "command": "/Users/yunfeng/miniconda3/bin/python",
+      "args": [
+        "-m",
+        "file_analyzer_mcp.server"
+      ],
+      "env": {
+        "FILE_ANALYZER_WORK_DIR": "/Users/yunfeng/Bench/ai_test/first_mcp"
+      }
+    }
+  }
+}
